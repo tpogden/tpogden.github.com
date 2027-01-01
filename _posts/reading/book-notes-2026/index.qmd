@@ -1,0 +1,80 @@
+---
+title: "Book Notes, 2026"
+date: "2026-12-31"
+categories: [reading]
+---
+
+1. _The Man Who Smiled (Wallander #4)_ by Henning Mankell
+
+2. _Master and Commander (Aubrey–Maturin #1)_ by Patrick O'Brian
+
+3. _Sidetracked (Wallander #5)_ by Henning Mankell
+
+4. _The Fifth Woman (Wallander #6)_ by Henning Mankell
+
+5. _The Book of Wilding_ by Isabella Tree and Charlie Burrell
+
+6. _Standing by the Wall (Slough House #8.5)_ by Mick Herron
+
+7. _One Step Behind (Wallander #7)_ by Henning Mankell
+
+8. _The Day of the Jackal_ by Frederick Forsyth
+
+9. _Before the Frost (Wallander #10)_ by Henning Mankell
+
+10. _The Dogs of War_ by Frederick Forsyth
+
+11. _A City on Mars_ by Kelly Weinersmith and Zach Weinersmith [★]{.star} --- What I like most is that it reads like the Weinersmiths got to their thesis through the writing rather than starting from it. And it's funny. I'm fond of the history, science and engineering of space travel but I leave this book convinced that the idea of settlement off-Earth in the next few decades is nonsense. Send robots.
+
+    > The Sun wants you dead... the whole Universe wants you dead.
+
+    In terms of location, only Mars and the Moon can be considered at all, and they are both horrible. The Moon has no carbon, no water and is covered in nasty regolith.
+
+    > Great location, bit of a fixer-upper.
+
+    If anything, the craters of eternal light may be useful for a research base. What about Mars?
+
+    > The average surface temp is about -60°C. There's no breathable air, but there are planet-wide dust storms and a layer of toxic dust on the ground. Leaving a 2°C warmer Earth for Mars would be like leaving a messy home so you can live in a toxic waste dump.
+
+    What about rotating space stations? Well land isn't the problem, there's already somewhere better down here.
+
+    > Antarctica is substantially more inviting than anywhere in space.
+
+    I enjoyed the detail and rigour of thinking about how humans would physically exist for long periods ex-Terra. Particularly the chapter on "Space Sex and Consequences Thereof", covering physiology, pregnancy, labour, childbirth and infancy. Not promising. Also enjoyed the chapter on Biosphere 2 and the experiments, having [spent a fun week there](/arizona/) once. On the potential of radioisotope thermoelectric generators, which have powered Voyager 1 and 2 since 1977:
+
+    > For every 2kg of plutonium, you get enough electricity to run a laptop. Cost ~$10M.
+
+    Less fun but still interesting are the chapters on space law and governance, including space company towns. Finally, space weapons.
+
+    > "The dinos became extinct because they didn't have a space program." — Larry Niven
+
+    > "Perhaps the reason the dinosaurs lasted for nearly two hundred million years is because they did _not_ have a space program." — Daniel Deudney
+
+12. _Empire_ by Niall Ferguson --- Economic history through a counterfactual    lens, taking the centuries of rule from London and asking what would have been different if the British Empire hadn't colonised North America, India, Africa, the West Indies. Comparing with e.g. French and Spanish legal and governance legacies. The claim is that for all their violence the British spread markets, rule of law, parliamentary government. That violence is here --- the Atlantic slave trade, the Bengal famine, Amritsar --- but framed as failure rather than as systemic. Short on the Irish famine.
+
+    Are counterfactual histories worth much given you can't falsify them? I'd be more swayed by comparison across actual recorded variation. Hard to separate what were existing conditions and what's just different about different places and people that were colonised.
+
+13. _The 99% Invisible City_ by Roman Mars
+
+14. _The Secret Pilgrim (George Smiley #8)_ by John le Carré
+
+15. _Slow Horses (Slough House #1)_ by Mick Herron
+
+16. _Rivers of London (Rivers of London #1)_ by Ben Aaronovitch
+
+17. _The Greeks_ by Roderick Beaton [★]{.star} --- A history of a people, rather than a state, over 3,500 years. For Beaton here, a Greek is whoever speaks the language so borders come and go while the story moves from Bronze Age Linear B and the Mycenaeans through Alexander and his successors, Byzantium, Constantinople and the Ottoman centuries to the state we call Greece and a global diaspora today. What they called themselves changed: _Achaeans_, _Hellenes_ (roughly for where they lived) then _Romaioi_, to identify themselves as citizens of Rome and then the Byzantine Empire. The latter I found interesting because educated Romans were also expected to know Greek. Marcus Aurelius even wrote his _Meditations_ in Greek.
+
+18. _The Next World War_ by Peter Apps
+
+19. _Harlem Shuffle_ by Colson Whitehead
+
+20. _There Are Rivers in the Sky_ by Elif Shafak [★]{.star} --- Starts with Ashurbanipal then meanders between Arthur, a Dickensian waif in 1800s London, Narin, a Yazidi girl in modern Mosul, and Zaleekhah in modern London in a houseboat. The first two are more interesting.
+
+    The locations are given 'By the Thames' and 'By the Tigris', because the running stream of the novel is water, a single drop joining the characters in space and time through rivers, seas, clouds, springs, wells. A second stream is words/poems, the Epic of Gilgamesh and its flood.
+
+    Arthur is obsessed with the cuneiform tablets in the British Museum, taken from Nineveh. He's based loosely on George Smith who first decoded the Epic. Narin's people are being pushed from their homeland in the most cruel ways.
+
+    > There are different wells within us.\
+    > Some fill with each good rain,\
+    > Others are far too deep for that.\
+    > --- Hafez
