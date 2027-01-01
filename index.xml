@@ -13,9 +13,19 @@
 <url>https://ogden.eu/glen-coe-004.jpg</url>
 <title>Thomas Ogden</title>
 <link>https://ogden.eu/</link>
+<height>81</height>
+<width>144</width>
 </image>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Mon, 19 Oct 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Book Notes, 2026</title>
+  <link>https://ogden.eu/book-notes-2026/</link>
+  <description><![CDATA[ 2026-12-31 ]]></description>
+  <category>reading</category>
+  <guid>https://ogden.eu/book-notes-2026/</guid>
+  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>022: The Fast Fourier Transform</title>
   <link>https://ogden.eu/webgpu-fast-fourier-transform/</link>
@@ -166,14 +176,6 @@
   <description><![CDATA[ The same simulation moved onto the GPU as a compute shader. ]]></description>
   <category>mf</category>
   <guid>https://ogden.eu/webgpu-compute-shader/</guid>
-  <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>003: Bouncing Particles</title>
-  <link>https://ogden.eu/webgpu-bouncing-particles/</link>
-  <description><![CDATA[ Particles with velocities that bounce off the walls on a fixed timestep. ]]></description>
-  <category>mf</category>
-  <guid>https://ogden.eu/webgpu-bouncing-particles/</guid>
   <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
